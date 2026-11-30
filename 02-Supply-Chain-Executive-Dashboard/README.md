@@ -1,6 +1,7 @@
 # 🚚 Supply Chain & Inventory Optimization Executive Dashboard (Power BI)
 
-![Supply Chain Dashboard Preview](Screenshot%202026-11-29%20004111.png)
+![Supply Chain Dashboard Preview](Screenshot%202026-11-30%20153352.png)
+
 
 ## 📌 Project Overview
 An end-to-end **Power BI Business Intelligence solution** built using the enterprise **Power BI Project (`.pbip`)** format to analyze supply chain logistics, carrier SLA compliance, warehouse bottlenecks, and multi-date revenue performance across regions.
